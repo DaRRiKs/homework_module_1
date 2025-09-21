@@ -1,0 +1,4 @@
+C:\Users\darri\source\repos\homework_module_1_tasks\homework_module_1_tasks\obj\Debug\net8.0\homework_module_1_tasks.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\darri\source\repos\homework_module_1_tasks\homework_module_1_tasks\obj\Debug\net8.0\homework_module_1_tasks.AssemblyInfoInputs.cache
+C:\Users\darri\source\repos\homework_module_1_tasks\homework_module_1_tasks\obj\Debug\net8.0\homework_module_1_tasks.AssemblyInfo.cs
+C:\Users\darri\source\repos\homework_module_1_tasks\homework_module_1_tasks\obj\Debug\net8.0\homework_module_1_tasks.csproj.CoreCompileInputs.cache
