@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("homework_module_1_tasks")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+983a7861ec3ee41b96b6146823697fbf2ae5f5a1")]
 [assembly: System.Reflection.AssemblyProductAttribute("homework_module_1_tasks")]
 [assembly: System.Reflection.AssemblyTitleAttribute("homework_module_1_tasks")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
